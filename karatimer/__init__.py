@@ -1,3 +1,4 @@
-from karatimer.timing import align
+from karatimer.model import load
+from karatimer.timing import align, units
 
-__all__ = ["align"]
+__all__ = ["align", "load", "units"]

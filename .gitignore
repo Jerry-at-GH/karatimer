@@ -4,3 +4,5 @@ __pycache__/
 *.py[cod]
 .ruff_cache/
 dist/
+# the weights are a release asset
+*.safetensors
